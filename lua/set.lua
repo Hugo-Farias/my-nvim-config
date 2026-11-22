@@ -48,6 +48,9 @@ vim.opt.splitright = true
 -- vim.o.keymodel = ""
 vim.opt.exrc = true -- source .nvim.lua and .nvim.lua from project directory
 
+-- Persistent local marks
+-- vim.opt.shada = { "'100", "<50", "s10", "h" }
+
 -- WORKAROUND: for session restoring with blank buffer
 -- vim.opt.sessionoptions = {
 --   "buffers",

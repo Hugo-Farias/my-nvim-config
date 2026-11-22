@@ -80,22 +80,6 @@ function M.set_is_project()
   return cwd
 end
 
-function M.load_previous_session()
-  local session_dir = vim.fn.stdpath("data") .. "/sessions/"
-  local files = vim.fn.glob(session_dir .. "*.vim", false, true)
-  if #files == 0 then
-    return
-  end
-  table.sort(files, function(a, b)
-    return vim.loop.fs_stat(a).mtime.sec > vim.loop.fs_stat(b).mtime.sec
-  end)
-  local last_session = files[1]
-  if last_session then
-    IsProject = true
-    vim.cmd("silent! source " .. vim.fn.fnameescape(last_session))
-  end
-end
-
 -- Save session in nvim-data/session with name based on the current working directory
 function M.smart_save_session()
   if not IsProject then
@@ -154,6 +138,28 @@ function M.load_session(item)
   end
 
   IsProject = true
+  -- M.smart_change_dir()
+  vim.defer_fn(function()
+    vim.cmd.e({ bang = true })
+  end, 300)
+end
+
+function M.load_previous_session()
+  local session_dir = vim.fn.stdpath("data") .. "/sessions/"
+  local files = vim.fn.glob(session_dir .. "*.vim", false, true)
+  if #files == 0 then
+    return
+  end
+  table.sort(files, function(a, b)
+    return vim.loop.fs_stat(a).mtime.sec > vim.loop.fs_stat(b).mtime.sec
+  end)
+  local last_session = files[1]
+  if last_session then
+    -- TODO: finish this, load session with module load_session
+    print("✔️ last_session ==>", last_session)
+    vim.cmd("silent! source " .. vim.fn.fnameescape(last_session))
+    IsProject = true
+  end
 end
 
 return M

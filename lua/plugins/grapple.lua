@@ -11,6 +11,7 @@ return {
 
     local output = {
       { "<leader>G", grapple.toggle_tags, desc = "Grapple: Toggle menu" },
+      { "qg", grapple.toggle_tags, desc = "Grapple: Toggle menu" },
       -- {
       --   "gA",
       --   function()

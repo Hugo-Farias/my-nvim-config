@@ -25,6 +25,8 @@ require("lazy").setup({
   { require("plugins.timber") },
   { require("plugins.nvim-spider") },
   { require("plugins.todo-comments") },
+
+  ---- Auto Pairs ----
   { require("plugins.nvim-autopairs") },
   -- { require("plugins.mini-pairs") },
 

@@ -45,7 +45,7 @@
         -- Key bindings for managing completions in virtual text mode.
         --
         key_bindings = {
-          accept = "<C-y>",
+          accept = "<C-CR>",
           accept_word = "<C-l>",
           accept_line = "<Tab>",
           clear = "<C-d>",

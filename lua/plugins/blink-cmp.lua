@@ -67,7 +67,8 @@ return { -- optional blink completion source for require statements and module a
       -- ["<C-k>"] = { "select_prev", "fallback" },
       ["<Down>"] = { "select_next", "fallback" },
       -- ["<C-j>"] = { "select_next", "fallback" },
-      ["<CR>"] = { "select_and_accept", "fallback" },
+      -- ["<CR>"] = { "select_and_accept", "fallback" },
+      ["<C-y>"] = { "select_and_accept", "fallback" },
 
       -- ["<Tab>"] = { "none", "fallback" },
 

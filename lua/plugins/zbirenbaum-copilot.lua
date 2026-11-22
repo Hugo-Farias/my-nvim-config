@@ -67,7 +67,7 @@ return {
     { "<leader>tp", "<cmd>Copilot panel<CR>", desc = "Toggle Agent Panel" },
     { "<C-j>", "<cmd>lua require('copilot.suggestion').accept_line()<CR>", desc = "Copilot: Accept Line", mode = "i" },
     { "<C-l>", "<cmd>lua require('copilot.suggestion').accept_word()<CR>", desc = "Copilot: Accept Word", mode = "i" },
-    { "<C-y>", "<cmd>lua require('copilot.suggestion').accept()<CR>", desc = "Copilot: Accept All", mode = "i" },
+    { "<C-CR>", "<cmd>lua require('copilot.suggestion').accept()<CR>", desc = "Copilot: Accept All", mode = "i" },
     { "<M-]>", "<cmd>lua require('copilot.suggestion').next()<CR>", desc = "Copilot: Next Suggestion", mode = "i" },
     { "<M-[>", "<cmd>lua require('copilot.suggestion').prev()<CR>", desc = "Copilot: Prev Suggestion", mode = "i" },
   },
