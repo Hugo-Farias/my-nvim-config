@@ -144,9 +144,10 @@ function M.load_session(item)
   end, 300)
 end
 
-function M.load_previous_session()
+function M.load_last_session()
   local session_dir = vim.fn.stdpath("data") .. "/sessions/"
   local files = vim.fn.glob(session_dir .. "*.vim", false, true)
+  vim.list_extend(files, vim.fn.glob(session_dir .. ".*.vim", false, true))
   if #files == 0 then
     return
   end
@@ -155,9 +156,7 @@ function M.load_previous_session()
   end)
   local last_session = files[1]
   if last_session then
-    -- TODO: finish this, load session with module load_session
-    print("✔️ last_session ==>", last_session)
-    vim.cmd("silent! source " .. vim.fn.fnameescape(last_session))
+    vim.cmd("source " .. vim.fn.fnameescape(last_session))
     IsProject = true
   end
 end
