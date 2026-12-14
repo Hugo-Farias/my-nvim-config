@@ -48,7 +48,7 @@ return {
         icon = " ",
         key = "p",
         desc = "Sessions",
-        action = OpenSession,
+        action = Open_session,
         -- action = function()
         --   Snacks.picker.projects({
         --     -- limit = 30,
@@ -58,7 +58,7 @@ return {
         -- action = ":lua Snacks.dashboard.pick('projects')",
       },
       { icon = "z", key = "z", desc = "zoxide", action = ":lua Snacks.dashboard.pick('zoxide')" },
-      { icon = " ", key = "s", desc = "Restore Session", action = utils.load_previous_session },
+      { icon = " ", key = "s", desc = "Restore Session", action = utils.load_last_session },
       { icon = "󰒲 ", key = "L", desc = "Lazy", action = ":Lazy", enabled = package.loaded.lazy ~= nil },
       { icon = " ", key = "q", desc = "Quit", action = ":qa" },
     },

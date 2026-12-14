@@ -60,7 +60,7 @@ local function close_all_buffers()
   end
 end
 
-function OpenSession()
+function Open_session()
   Snacks.picker.files({
     cwd = vim.fn.stdpath("data") .. "/sessions",
     matcher = {
@@ -265,7 +265,7 @@ return {
     { "<leader>sy", search_scratch_files, desc = "Snacks: Search Custom Scratch Files" },
     { "<leader>s.", "<cmd>lua Snacks.scratch.select()<CR>", desc = "Snacks: Pick Project Scratch File" },
     { "<leader>.", "<cmd>lua Snacks.scratch()<CR>", desc = "Snacks: Open Project Scratch File" },
-    { "<leader>sp", OpenSession, desc = "Snacks: Search Projects" },
+    { "<leader>sp", Open_session, desc = "Snacks: Search Projects" },
     { "<leader>su", "<cmd>lua Snacks.picker.undo({focus='list', layout='right'})<CR>", desc = "Snacks: Search Undos" },
     -- { "<leader>st", searchTodos, desc = "Snacks: Search Every TODO" },
     -- { "<leader>sT", function () searchTodos([[( TODO\:| FIX\:)]]) end, desc = "Snacks: Search TODOs" },

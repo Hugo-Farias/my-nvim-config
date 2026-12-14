@@ -19,6 +19,7 @@ return {
       colors["FloatBorder"] = { fg = "#3c4048" }
       colors["SnacksIndentScope"] = { fg = "#668080" }
       colors["SnacksPickerDir"] = { fg = "#4d6666" }
+      colors["Visual"] = { bg = "#26484d" }
       -- colors["SnacksPickerFile"] = { fg = colors.white }
     end,
   },
