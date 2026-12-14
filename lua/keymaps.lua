@@ -604,7 +604,7 @@ end, {
 -------------------------------------------------------------------------------
 
 ---- Ctrl-Backspace: delete word before cursor
-set({ "c", "i" }, "<C-Backspace>", "<C-o>db", { noremap = true, desc = "Delete word before cursor" })
+set({ "c", "i" }, "<C-Backspace>", "<C-o>db<BS>", { noremap = true, desc = "Delete word before cursor" })
 
 ---- Ctrl-Delete: delete word after curso
 set({ "c", "i" }, "<C-Delete>", "<C-o>de", { noremap = true, desc = "Delete word after cursor" })
